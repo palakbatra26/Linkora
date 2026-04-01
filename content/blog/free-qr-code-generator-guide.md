@@ -2,7 +2,7 @@
 title: "Free QR Code Generator: How to Create QR Codes for Your Business"
 description: "Create free QR codes for your business with built-in analytics. Learn how to use QR codes for marketing, menus, events, and more."
 date: "2026-03-03"
-author: "Kelvin Amoaba"
+author: "Palak Batra"
 tags: ["qr code", "qr code generator", "marketing", "guide"]
 published: true
 ---

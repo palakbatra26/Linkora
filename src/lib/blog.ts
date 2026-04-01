@@ -91,7 +91,7 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
     title: String(data.title),
     description: String(data.description),
     date: parseDateString(data.date),
-    author: data.author ? String(data.author) : "Kelvin Amoaba",
+    author: data.author ? String(data.author) : "Palak Batra",
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     image: data.image ? String(data.image) : undefined,
     published: data.published !== false,

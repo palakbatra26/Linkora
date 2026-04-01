@@ -27,7 +27,7 @@ const DashboardHeader = () => {
           <IconBrandDiscord size={18} stroke={1.5} />
         </Link>
         <Link
-          href="https://github.com/AmoabaKelvin/ishortn.ink"
+          href="https://github.com/palakbatra26/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-neutral-400 transition-colors hover:text-neutral-900"

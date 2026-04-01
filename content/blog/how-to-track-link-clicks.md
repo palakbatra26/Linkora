@@ -2,7 +2,7 @@
 title: "How to Track Link Clicks: The Complete Guide to Link Analytics"
 description: "Learn how to track link clicks, measure campaign performance, and understand your audience with link analytics. Step-by-step guide with practical examples."
 date: "2026-03-05"
-author: "Kelvin Amoaba"
+author: "Palak Batra"
 tags: ["link analytics", "click tracking", "marketing", "guide"]
 published: true
 ---

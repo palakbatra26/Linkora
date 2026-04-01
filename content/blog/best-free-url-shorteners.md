@@ -2,7 +2,7 @@
 title: "Best Free URL Shorteners in 2026: Complete Comparison Guide"
 description: "Compare the top free URL shorteners including Bitly, TinyURL, Rebrandly, and iShortn. Find the best link shortener for your needs with our detailed comparison."
 date: "2026-03-06"
-author: "Kelvin Amoaba"
+author: "Palak Batra"
 tags: ["url shortener", "comparison", "free tools", "link management"]
 published: true
 ---

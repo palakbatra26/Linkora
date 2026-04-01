@@ -6,8 +6,8 @@ import { Link } from "next-view-transitions";
 import { APP_TITLE } from "@/lib/constants/app";
 
 
-const githubUrl = "https://github.com/AmoabaKelvin/ishortn.ink";
-const twitterUrl = "https://twitter.com/kelamoaba";
+const githubUrl = "https://github.com/palakbatra26/";
+const twitterUrl = "https://github.com/palakbatra26/";
 
 const isExternalHref = (href: string) => href.startsWith("http") || href.startsWith("mailto:");
 
@@ -155,7 +155,7 @@ export const Footer = () => {
               rel="noopener noreferrer"
               className="text-neutral-600 underline underline-offset-4 transition-colors hover:text-neutral-900"
             >
-              Amoaba Kelvin
+              Palak Batra
             </a>
           </p>
         </div>

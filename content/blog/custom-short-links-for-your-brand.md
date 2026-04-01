@@ -2,7 +2,7 @@
 title: "How to Create Custom Short Links for Your Brand"
 description: "Learn how to create branded short links with custom domains. Boost click-through rates and brand recognition with personalized URLs."
 date: "2026-03-04"
-author: "Kelvin Amoaba"
+author: "Palak Batra"
 tags: ["custom links", "branding", "custom domains", "tutorial"]
 published: true
 ---

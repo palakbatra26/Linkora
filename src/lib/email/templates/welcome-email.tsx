@@ -49,7 +49,7 @@ export const WelcomeEmail = ({ userFirstname }: WelcomeEmailProps) => (
         <Text style={paragraph}>
           Best,
           <br />
-          Kelvin Amoaba
+        Palak Batra
           <br />
           iShortn Developer
         </Text>

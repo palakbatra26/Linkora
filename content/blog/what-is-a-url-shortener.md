@@ -2,7 +2,7 @@
 title: "What Is a URL Shortener and How Does It Work?"
 description: "Learn what URL shorteners are, how they work, and why they're essential for marketing, social media, and tracking link performance."
 date: "2026-03-08"
-author: "Kelvin Amoaba"
+author: "Palak Batra"
 tags: ["url shortener", "link management", "guide"]
 published: true
 ---

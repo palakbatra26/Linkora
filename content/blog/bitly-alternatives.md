@@ -2,7 +2,7 @@
 title: "7 Best Bitly Alternatives in 2026 (Free and Paid)"
 description: "Looking for a Bitly alternative? Compare the best URL shorteners that offer more features, better pricing, or more generous free plans than Bitly."
 date: "2026-03-01"
-author: "Kelvin Amoaba"
+author: "Palak batra"
 tags: ["bitly alternative", "url shortener", "comparison", "link management"]
 published: true
 ---

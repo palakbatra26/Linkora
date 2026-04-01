@@ -2,7 +2,7 @@
 title: "How to Use Short Links in Social Media Marketing"
 description: "Maximize your social media impact with short links. Learn strategies for using URL shorteners on Twitter, Instagram, LinkedIn, and TikTok."
 date: "2026-03-02"
-author: "Kelvin Amoaba"
+author: "Palak Batra"
 tags: ["social media", "marketing", "short links", "guide"]
 published: true
 ---

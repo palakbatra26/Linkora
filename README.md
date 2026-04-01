@@ -4,20 +4,7 @@
   Simple, Fast, and Insightful. Enhance your online presence with our robust URL shortening and tracking solution.
 </p>
 
-<p align="center">
-  <a href="https://github.com/AmoabaKelvin/ishortn.ink/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/AmoabaKelvin/ishortn.ink" alt="License" />
-  </a>
-  <a href="https://github.com/AmoabaKelvin/ishortn.ink/stargazers">
-    <img src="https://img.shields.io/github/stars/AmoabaKelvin/ishortn.ink" alt="Stars" />
-  </a>
-  <a href="https://github.com/AmoabaKelvin/ishortn.ink/network/members">
-    <img src="https://img.shields.io/github/forks/AmoabaKelvin/ishortn.ink" alt="Forks" />
-  </a>
-  <a href="https://github.com/AmoabaKelvin/ishortn.ink/issues">
-    <img src="https://img.shields.io/github/issues/AmoabaKelvin/ishortn.ink" alt="Issues" />
-  </a>
-</p>
+
 
 <p align="center">
   <a href="#features"><strong>Features</strong></a> ·
