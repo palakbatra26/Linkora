@@ -51,8 +51,8 @@
 
 Here's how you can contribute:
 
-- [Open an issue](https://github.com/AmoabaKelvin/ishortn.ink/issues) if you believe you've encountered a bug.
-- Make a [pull request](https://github.com/AmoabaKelvin/ishortn.ink/pull) to add new features/make quality-of-life improvements/fix bugs.
+- [Open an issue](https://github.com/palakbatra26/) if you believe you've encountered a bug.
+- Make a [pull request](https://github.com/palakbatra26/) to add new features/make quality-of-life improvements/fix bugs.
 
 ## License
 
